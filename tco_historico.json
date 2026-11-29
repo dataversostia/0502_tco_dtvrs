@@ -3,7 +3,7 @@
  "moneda": "Bs por USD",
  "fuente": "Banco Central de Bolivia (TCO venta)",
  "formato_fecha": "dd-mm-aaaa",
- "generado": "28-11-2026 08:45",
+ "generado": "29-11-2026 09:16",
  "serie": [
   {
    "fecha": "05-08-2024",
@@ -3387,6 +3387,10 @@
   },
   {
    "fecha": "28-11-2026",
+   "tco_bcb": 11.9
+  },
+  {
+   "fecha": "29-11-2026",
    "tco_bcb": 11.9
   }
  ]
