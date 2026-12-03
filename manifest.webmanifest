@@ -1,0 +1,39 @@
+{
+ "id": "./dashboard_tco_oficial_dtvrs.html",
+ "name": "Tipo de Cambio Oficial - Dataversos",
+ "short_name": "TCO",
+ "description": "Tipo de cambio oficial (Bs por USD), actualizado a diario por Dataversos.",
+ "lang": "es",
+ "start_url": "./dashboard_tco_oficial_dtvrs.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#333F50",
+ "theme_color": "#333F50",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
